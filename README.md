@@ -85,7 +85,7 @@ npm run snapshot:github
 ## Notes
 
 - GitHub API responses are cached in `localStorage` for 6 hours.
-- `public/og-image.jpg` is the 1200×630 social preview.
+- `public/og-preview.jpg` is the 1200×630 social preview.
 - The interactive desktop is intentionally client-side; the static fallback is
   the crawlable/no-JS version.
 - `public/top-languages.svg` is a generated snapshot used outside the app.
