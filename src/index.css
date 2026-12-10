@@ -131,6 +131,15 @@ img.pixelated {
   outline-offset: 1px;
 }
 
+/* Text fields already indicate focus via their border color, so the OS-level
+   outline would look like a selection box. Suppress it for inputs, textareas,
+   and window dialogs (which have their own focused border). */
+input:focus-visible,
+textarea:focus-visible,
+[role="dialog"]:focus-visible {
+  outline: none;
+}
+
 /* Window animations */
 @keyframes window-in {
   from {
